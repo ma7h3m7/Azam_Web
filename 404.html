@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 | الصفحة غير موجودة</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@200;400;600;700&family=Outfit:wght@200;400;600;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .error-page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #050505 0%, #000 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 20px;
+        }
+        .error-code {
+            font-family: var(--font-english);
+            font-size: clamp(5rem, 15vw, 10rem);
+            font-weight: 900;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1;
+            margin-bottom: 20px;
+            letter-spacing: -5px;
+        }
+        .error-message {
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            max-width: 500px;
+        }
+        .error-logo {
+            height: 50px;
+            width: auto;
+            margin-bottom: 30px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body class="lang-ar">
+
+    <div class="error-page">
+        <!-- Ambient Background Glows -->
+        <div class="ambient-glow glow-1"></div>
+        <div class="ambient-glow glow-2"></div>
+
+        <img src="logo.png" alt="Logo" class="error-logo" onerror="this.style.display='none';">
+        
+        <div class="error-code">404</div>
+        
+        <h2 style="margin-bottom: 10px;">عذرًا، هذه الصفحة غير موجودة</h2>
+        <p class="error-message">يبدو أنك سلكت طريقًا غير موجود. دعنا نساعدك في العودة إلى المسار الصحيح.</p>
+        
+        <a href="index.html" class="btn-primary">
+            <span>العودة للرئيسية</span>
+        </a>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="mouse-light"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
